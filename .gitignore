@@ -1,0 +1,22 @@
+# Node (poddium-bridge)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Flutter/Dart build artifacts (app has its own .gitignore too)
+poddium/build/
+poddium/.dart_tool/
+poddium/.flutter-plugins-dependencies
+poddium/android/local.properties
+
+# Scratch analysis output
+poddium/analysis*.txt
